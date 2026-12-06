@@ -1,0 +1,24 @@
+{
+  "device": {
+    "marketing_name": "Redmi Note 9",
+    "codename": "merlin"
+  },
+  "rom": {
+    "version": "V13.0.3.0.SJOIDXM",
+    "miui": "MIUI 13",
+    "android": "Android 12",
+    "region": "Indonesia",
+    "branch": "Stable",
+    "security_patch": "2022-11"
+  },
+  "theme_target": {
+    "style": "iOS-inspired",
+    "format": "MTZ",
+    "compatibility_baseline": "MIUI 13 / Android 12 / merlin / Indonesia",
+    "notes": [
+      "Validate the theme on the exact installed ROM before distribution.",
+      "Do not assume that a ZIP-repacked MTZ is installable.",
+      "Do not replace or modify compiled system APKs or framework resources as part of ordinary theme packaging."
+    ]
+  }
+}
