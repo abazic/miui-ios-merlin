@@ -1,0 +1,5 @@
+base/*.mtz
+dist/*.mtz
+__pycache__/
+*.pyc
+.DS_Store
